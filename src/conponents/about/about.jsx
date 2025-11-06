@@ -1,8 +1,6 @@
-import React from "react";
-
 const About = () => {
   return (
-    <section className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100 via-gray-200 to-gray-300 text-gray-800">
+    <section className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100  via-gray-200 to-gray-300 dark:bg-linear-to-br dark:from-slate-900 dark:via-slate-800 dark:to-gray-900 dark:text-white">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* --- Left Title Section --- */}
         <div className="text-center md:text-left space-y-4">
@@ -13,17 +11,17 @@ const About = () => {
             About Me
           </h2>
           <div className="w-24 h-1 bg-yellow-500 mx-auto md:mx-0 rounded-full"></div>
-          <p className="text-lg text-gray-600 font-medium italic">
+          <p className="text-lg text-gray-600 dark:text-white font-medium italic">
             A quick glimpse into who I am and what drives me as a developer.
           </p>
         </div>
 
         {/* --- Right Content Section --- */}
-        <div className="space-y-5 leading-relaxed text-center md:text-left">
+        <div className="space-y-5 leading-relaxed text-center md:text-left font-medium">
           <p>
             I'm{" "}
-            <span className="font-semibold text-gray-900">Fazal Sultan</span>, a
-            passionate{" "}
+            <span className="font-semibold text-yellow-500">Fazal Sultan</span>,
+            a passionate{" "}
             <span className="text-yellow-500 font-semibold">
               Frontend Developer
             </span>{" "}
@@ -43,7 +41,7 @@ const About = () => {
             innovation.
           </p>
 
-          <p className="font-medium text-gray-700">
+          <p className="font-medium text-gray-700 dark:text-white ">
             My rule of thumb is to blend{" "}
             <span className="text-yellow-500">clarity, elegance,</span>
             and <span className="text-yellow-500">innovation</span> in every

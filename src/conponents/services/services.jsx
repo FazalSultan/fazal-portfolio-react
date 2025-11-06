@@ -3,12 +3,15 @@ import { services } from "../../constants/contant";
 
 const Services = () => {
   return (
-    <section className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100 via-gray-200 to-gray-300 text-gray-800" id="services">
+    <section
+      className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100  via-gray-200 to-gray-300 dark:bg-linear-to-br dark:from-slate-900 dark:via-slate-800 dark:to-gray-900 dark:text-white"
+      id="services"
+    >
       <div className="space-y-2 text-center max-w-2xl mx-auto mb-12">
         <div className="py-2 text-4xl md:text-6xl font-extrabold text-yellow-500 tracking-tight">
           Services
         </div>
-        <div className="text-center text-gray-600 text-[18px] font-medium">
+        <div className="text-center text-gray-600 dark:text-white text-[18px] font-medium">
           I offer modern, responsive, and high-performing web solutions that
           bring your ideas to life. From crafting sleek user interfaces to
           optimizing performance, I ensure every project delivers a seamless

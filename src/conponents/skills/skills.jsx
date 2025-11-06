@@ -3,7 +3,7 @@ import SkillsSet from "./skillsSet";
 
 const Skills = () => {
   return (
-    <section className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100 via-gray-200 to-gray-300 text-gray-800" >
+    <section className="px-6 md:px-28 py-24 bg-linear-to-br from-gray-100  via-gray-200 to-gray-300 dark:bg-linear-to-br dark:from-slate-900 dark:via-slate-800 dark:to-gray-900 dark:text-white">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* skillset Title */}
         <div className="text-center md:text-left space-y-4">
